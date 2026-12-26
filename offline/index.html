@@ -1,0 +1,66 @@
+<!doctype html>
+<!--
+{{license}}-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="icon" id="appIcon" href="data:image/svg+xml;base64,{{icon}}">
+<title>LXPatternGlimpse</title>
+<style>{{css}}</style>
+</head>
+<body>
+<header></header>
+<main>
+  <section id="work">
+    <nav>
+      <button id="sample" data-label="loadSample"><i data-icon="sample"></i><span data-t="sample"></span></button>
+      <button id="paste"><i data-icon="paste"></i><span data-t="paste"></span></button>
+      <button id="open"><i data-icon="open"></i><span data-t="open"></span></button>
+      <input type="file" id="files" multiple hidden accept=".txt,.md,.log,.csv,.tsv,.json,.xml,.html,.srt,text/*">
+    </nav>
+    <div id="notice" role="status"></div>
+    <div id="paper">
+      <div id="cover">
+        {{harbor}}
+        <div class="heading">
+          <h1 data-t="sampleName"></h1>
+          <p><span class="star">✦</span> <span data-t="shift"></span> · <span data-t="log"></span></p>
+        </div>
+      </div>
+      <div id="sourceBar" hidden>
+        <select id="source" data-label="source"></select>
+        <span id="batch"></span>
+      </div>
+      <div id="reader">
+        <div id="document" tabindex="0"></div>
+        <div id="map" aria-hidden="true"></div>
+      </div>
+      <footer>
+        <span><i class="currentKey"></i><span data-t="current"></span></span>
+        <span><i class="otherKey"></i><span data-t="other"></span></span>
+        <span class="local"><i data-icon="privacy"></i><span data-t="privacy"></span></span>
+      </footer>
+    </div>
+  </section>
+  <aside></aside>
+</main>
+<dialog id="editor">
+  <h2 data-t="paste"></h2>
+  <p data-t="draftHint"></p>
+  <textarea id="draft" rows="9" data-label="draft" spellcheck="false"></textarea>
+  <div id="draftError" role="alert"></div>
+  <div class="actions"><button data-t="cancel" id="cancel"></button><button class="primary" id="apply" data-t="apply"></button></div>
+</dialog>
+<dialog id="guide">
+  <h2 data-t="help"></h2>
+  <h3 data-t="helpHead"></h3><p data-t="help1"></p>
+  <h3 data-t="helpSearch"></h3><p data-t="help2"></p>
+  <h3 data-t="helpExport"></h3><p data-t="help3"></p>
+  <h3 data-t="helpExt"></h3><p data-t="help4"></p>
+  <div class="actions"><button class="primary" id="close" data-t="close"></button></div>
+</dialog>
+<script>{{js}}</script>
+</body>
+</html>

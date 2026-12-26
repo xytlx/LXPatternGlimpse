@@ -1,0 +1,7 @@
+node_modules/
+.qa/
+.DS_Store
+Thumbs.db
+/LXPatternGlimpse.html
+*.zip
+*.log

@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "LXPatternGlimpse",
+  "description": "Find words, codes and digit sequences in the current page with four simple patterns.",
+  "version": "0.1.0",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "LXPatternGlimpse",
+    "default_popup": "popup.html",
+    "default_icon": {"16": "16.png", "32": "32.png", "48": "48.png"}
+  },
+  "icons": {"16": "16.png", "32": "32.png", "48": "48.png", "128": "128.png"}
+}
