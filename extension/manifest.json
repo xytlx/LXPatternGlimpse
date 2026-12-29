@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "LXPatternGlimpse",
   "description": "Find words, codes and digit sequences in the current page with four simple patterns.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "permissions": ["activeTab", "scripting"],
   "action": {
     "default_title": "LXPatternGlimpse",

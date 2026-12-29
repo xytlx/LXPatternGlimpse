@@ -140,7 +140,7 @@
         ranges = hits.map(h=>rangeFor(blocks[h.doc],h.start,h.end));
         if (ranges.length) {
           sheet = new CSSStyleSheet();
-          sheet.replaceSync('::highlight(lxpg-all){background:#9ae6ff;color:#09233a}::highlight(lxpg-current){background:#ffce57;color:#111;text-decoration:underline}');
+          sheet.replaceSync('::highlight(lxpg-all){background:#9ae6ff;color:#09233a}::highlight(lxpg-current){background:#6ce6f1;color:#111;text-decoration:underline}');
           document.adoptedStyleSheets = [...document.adoptedStyleSheets,sheet];
           CSS.highlights.set(names[0],new Highlight(...ranges));
           focus(0);

@@ -1,5 +1,8 @@
 # LXPatternGlimpse
 
+**0.1.1**  In the offline page, press **Alt + /** to find a button or field. Enter moves focus without activating it. Esc returns to your work. Keyboard focus is easier to see and the page respects reduced motion.
+
+
 Find words, identifiers and digit sequences with four simple patterns. Use the
 toolbar popup on the current web page, or practice and search local text in a
 standalone offline file.

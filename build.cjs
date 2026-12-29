@@ -9,4 +9,4 @@ const parts = {
   js: ['extension/core.js','extension/messages.js','extension/panel.js','offline/app.js'].map(read).join('\n')
 };
 const html = read('offline/index.html').replace(/\{\{(\w+)\}\}/g,(_,key)=>parts[key]);
-fs.writeFileSync(process.argv[2] || 'LXPatternGlimpse.html',html);
+fs.writeFileSync(process.argv[2] || 'LXPatternGlimpse.html',require('./workspace.cjs')(html));

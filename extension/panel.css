@@ -57,7 +57,7 @@ input::placeholder,textarea::placeholder { color:#95a9c1 }
 .nav strong { font-size:16px; font-weight:600; margin-right:auto }
 output { font:600 15px var(--mono); color:var(--accent); margin-right:7px }
 #message:not(:empty) { padding-top:12px }
-#message.warning { color:#ffd48d }
+#message.warning { color:#cbdbfa }
 .popup { width:402px; background:var(--surface) }
 .popup header { padding:14px 16px; gap:6px; background:#0e1a2b }
 .popup .brand { font-size:16px; gap:7px }

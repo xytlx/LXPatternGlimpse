@@ -46,7 +46,7 @@
   <path d="M327 115V96m-7 9h17m8 38v-40m-9 9h14" stroke="#0b1f32" stroke-width="2"/>
   <path d="M357 132h22v11h-22zm48 0h22v11h-22z" fill="#38858d"/>
   <path d="M381 132h22v11h-22zm-24-13h22v11h-22z" fill="#425f90"/>
-  <g fill="#ffde9b">
+  <g fill="#a1eff6">
     <path d="M316 126h6v4h-6zm10 0h6v4h-6zm10 0h6v4h-6zm151-21h6v5h-6zm84-6h6v6h-6zm11 0h6v6h-6z"/>
     <circle cx="327" cy="96" r="2"/><circle cx="549" cy="26" r="2"/>
   </g>
